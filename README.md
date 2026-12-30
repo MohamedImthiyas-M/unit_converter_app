@@ -10,7 +10,7 @@ A multi-screen Flutter unit converter featuring a home menu and one reusable dat
 
 <p align="center">
   <img src="Screenshot_1.png" alt="Home menu screen" width="280" />
-  <img src="Screenshot%20_2.png" alt="Unit converter screen" width="280" />
+  <img src="Screenshot_2.png" alt="Unit converter screen" width="280" />
 </p>
 
 ## Features
