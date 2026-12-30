@@ -8,11 +8,10 @@ A multi-screen Flutter unit converter featuring a home menu and one reusable dat
 
 ## Preview
 
-<!-- Upload your screenshots to the repo root as home.png and converter.png -->
 <p align="center">
-  <img src="home.png" alt="Home menu screen" width="280" />
-  &nbsp;&nbsp;
-  <img src="converter.png" alt="Unit converter screen" width="280" />
+  <img src="Screenshot_1.png" alt="Home menu screen" width="280" />
+    
+  <img src="Screenshot%20_2.png" alt="Unit converter screen" width="280" />
 </p>
 
 ## Features
